@@ -135,7 +135,7 @@
     <div class="header">
         <div class="icon">&#128737;</div>
         <h1>Privacy Policy</h1>
-        <p class="subtitle">Last Updated: December 17, 2026</p>
+        <p class="subtitle">Last Updated: December 30, 2026</p>
     </div>
 
     <div class="container">
@@ -170,13 +170,13 @@
             <div class="section">
                 <h2>3. Data Storage &amp; Security</h2>
                 <p>
-                    All your farming data is stored locally on your device using a secure SQLite database. We do not store your data on our servers.
+                    Farm records are stored in a local SQLite database in the app sandbox. We do not operate a server that stores your farming records. Google sign-in connects optional backups; it is not a lock on local records.
                 </p>
                 <p>
-                    If you enable Google Drive backup, your data is encrypted and stored in your personal Google Drive account. We do not have access to your Google Drive data.
+                    If you enable Google Drive backup, FarmBuddy uses the drive.appdata permission to store and restore its own backup files in the hidden application-data folder of your Google Drive account. It does not request access to your other Drive files. Transfers use HTTPS and Google manages storage protection. Backup JSON and CSV exports are readable data, not separately password-encrypted archives.
                 </p>
                 <p>
-                    We implement appropriate security measures to protect your personal information against unauthorized access, alteration, or destruction.
+                    Version 1.0.3 disables Android platform backup and excludes app data from platform backup/device transfer. Its optional Drive backup is separate. It retains up to three previous recovery copies after successful backup replacement. Keep exported files in a location you trust.
                 </p>
             </div>
 
@@ -213,8 +213,8 @@
                 <ul>
                     <li>Access all your data within the app at any time.</li>
                     <li>Export your data in JSON or CSV format.</li>
-                    <li>Delete your data by uninstalling the app or clearing app data.</li>
-                    <li>Revoke Google Drive access at any time through the app settings or your Google account settings.</li>
+                    <li>Remove local records by clearing app data or uninstalling. This does not delete Drive backups or files you exported/shared. Version 1.0.3 Settings includes Delete cloud backups to remove FarmBuddy backup and recovery files from the connected account.</li>
+                    <li>Disconnect/revoke Google access in version 1.0.3 Settings or through your Google account. Disconnect turns off automatic backup but does not itself delete existing cloud backups. Delete cloud backups before disconnecting if you want them removed.</li>
                     <li>Contact us to request data deletion or ask questions about your data.</li>
                 </ul>
             </div>
